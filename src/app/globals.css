@@ -156,6 +156,21 @@
   }
 }
 
+/* Wizard step transition — subtle rise when advancing between steps */
+@keyframes step-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.step-enter {
+  animation: step-enter 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
 /* Before/after slider — hide the native range chrome, keep it interactive */
 .ba-range {
   -webkit-appearance: none;

@@ -16,7 +16,7 @@ export default async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="on-dark bg-ink-950 pb-24 pt-16 text-slate-400 md:pb-12 md:pt-20">
+    <footer className="on-dark bg-[#10061f] pb-24 pt-16 text-slate-400 md:pb-12 md:pt-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Row 1 — brand, links, contact, Google Business */}
         <div className="grid gap-10 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">

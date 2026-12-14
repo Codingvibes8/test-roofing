@@ -45,7 +45,7 @@ export default function Navbar() {
         className="pointer-events-none absolute left-0 top-0 h-px w-px"
       />
       <header
-        className={`on-dark sticky top-0 z-50 bg-ink-950 transition-shadow duration-300 ${
+        className={`on-dark sticky top-0 z-50 bg-[#10061f] transition-shadow duration-300 ${
           scrolled ? "shadow-lg shadow-black/25" : ""
         }`}
       >
@@ -126,7 +126,7 @@ export default function Navbar() {
               animate={{ height: "auto", opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-              className="overflow-hidden border-t border-white/10 bg-ink-900 lg:hidden"
+              className="overflow-hidden border-t border-white/10 bg-[#10061f] lg:hidden"
             >
               <nav aria-label="Mobile" className="px-4 pb-6 pt-3 sm:px-6">
                 <ul className="divide-y divide-white/5">
